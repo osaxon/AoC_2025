@@ -3,7 +3,7 @@ import { solve } from "./main";
 
 describe("Day 1 Tests", () => {
   test("readInputData should read file content", async () => {
-    const content = await readInputData("Day 1/input.txt");
+    const content = await readInputData("day_01/input.txt");
     expect(content).toBeDefined();
     expect(typeof content).toBe("string");
     expect(content.length).toBeGreaterThan(0);

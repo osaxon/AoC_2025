@@ -5,10 +5,10 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "jest",
+    "test": "jest day_$npm_config_num",
     "test:watch": "jest --watch",
     "dev": "tsx",
-    "start:day1": "tsx \"Day 1/run.ts\""
+    "start": "tsx \"day_$npm_config_num/run.ts\""
   },
   "author": "",
   "license": "ISC",

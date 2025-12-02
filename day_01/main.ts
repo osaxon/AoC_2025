@@ -1,11 +1,11 @@
 import { readInputData } from "../readFile";
 
 function formatToInstructionsArray(data: string): string[] {
-  return data.split("\n").filter(line => line.trim() !== "");
+  return data.split("\n").filter((line) => line.trim() !== "");
 }
 
 async function loadInstructions(): Promise<string[]> {
-  const rawData = await readInputData("Day 1/input.txt");
+  const rawData = await readInputData("day_01/input.txt");
   return formatToInstructionsArray(rawData);
 }
 
@@ -20,10 +20,9 @@ export function solve(instructions: string[]): number {
     const dir: string = instruction.slice(0, 1);
     let move: number = Number(instruction.slice(1));
     if (move > max) {
-      move = move % 100
+      move = move % 100;
     }
     if (dir === "R") {
-
       if (currPos + move > max) {
         currPos -= 100;
         currPos += move;
